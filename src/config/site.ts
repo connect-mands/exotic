@@ -10,7 +10,7 @@ export const siteConfig = {
   },
   phone: "+91 91477 52663",
   phoneHref: "tel:+919147752663",
-  whatsappHref: "https://wa.me/919147752663",
+  whatsappHref: "https://wa.me/919147752662",
   email: "query@exoticyatra.com",
   emailHref: "mailto:query@exoticyatra.com",
   enquiryRecipient: "query@exoticyatra.com",
