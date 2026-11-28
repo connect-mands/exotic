@@ -153,7 +153,10 @@ export function EnquiryForm({
       }
       if (!leadConversionFired.current) {
         leadConversionFired.current = true;
-        trackLeadFormConversion();
+        trackLeadFormConversion({
+          email: values.email,
+          phone: values.mobile,
+        });
       }
       setSubmitted(true);
       onSuccess?.();
